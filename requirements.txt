@@ -1,0 +1,6 @@
+pandas
+numpy
+openpyxl
+tqdm
+scikit-learn
+git+https://github.com/kingkillery/Spreadsheet_LLM_Encoder.git
